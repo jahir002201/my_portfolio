@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Full-Stack Developer and AI Engineer specializing in React, Next.js, Node.js, Express.js, Django, FastAPI, Laravel, and Forward Deployed Engineering.",
+    "Full-Stack Developer & AI Engineer specializing in React, Next.js, Node.js, Express.js, Django, FastAPI, Laravel, and Forward Deployed Engineering.",
 
   keywords: [
     "Md Jahirul Islam",
@@ -73,7 +73,7 @@ export const metadata: Metadata = {
     siteName: "Md Jahirul Islam Portfolio",
     title: "Md Jahirul Islam | Full-Stack Developer & AI Engineer",
     description:
-      "Full-Stack Developer, AI Engineer specializing in React, Next.js, Node.js, Express.js, Django, FastAPI, Laravel, and Forward Deployed Engineering.",
+      "Full-Stack Developer & AI Engineer specializing in React, Next.js, Node.js, Express.js, Django, FastAPI, Laravel, and Forward Deployed Engineering.",
     images: [
       {
         url: "/og-image.png",
