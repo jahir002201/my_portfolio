@@ -3,7 +3,16 @@
 import Fireworks from "./Fireworks";
 
 const Hero = () => {
-  const technologies = ["Django", "Laravel", "React", "Next.js"];
+  const technologies = [
+    "React",
+    "Next.js",
+    "Node.js",
+    "Express.js",
+    "Django",
+    "FastAPI",
+    "Laravel",
+    "AI Engineering",
+  ];
 
   return (
     <section
@@ -20,28 +29,33 @@ const Hero = () => {
 
       {/* Hero Content */}
       <div className="relative z-10 mx-auto w-full max-w-4xl text-center">
+
         {/* Welcome Badge */}
         <p className="mb-6 inline-flex rounded-full border border-cyan-400/30 bg-cyan-400/10 px-5 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-cyan-300 sm:text-sm">
           Welcome to my portfolio
         </p>
 
-        {/* Heading */}
+        {/* Main Heading - SEO */}
         <h1 className="text-4xl font-extrabold leading-tight tracking-tight sm:text-5xl md:text-6xl lg:text-7xl">
-          <span className="block text-gray-200">Hey, I&apos;m</span>
+          <span className="block text-gray-200">
+            Hey, I&apos;m
+          </span>
 
           <span className="mt-3 block bg-gradient-to-r from-cyan-300 via-blue-400 to-purple-400 bg-clip-text text-transparent">
             Jahirul Islam
           </span>
         </h1>
 
-        {/* Role */}
-        <h2 className="mt-6 text-xl font-medium text-gray-200 sm:text-2xl md:text-3xl">
-          Full-Stack Developer
+        {/* Professional Role */}
+        <h2 className="mt-6 text-xl font-semibold text-gray-200 sm:text-2xl md:text-3xl">
+          Full-Stack Developer & AI Engineer
         </h2>
 
-        {/* Description */}
+        {/* SEO-friendly Description */}
         <p className="mx-auto mt-5 max-w-2xl text-base leading-7 text-gray-300 sm:text-lg md:text-xl">
-          Building clean, scalable web applications with modern technologies and AI-powered solutions.
+          I build modern, scalable web applications and AI-powered
+          solutions using React, Next.js, Node.js, Express.js,
+          Django, FastAPI, and Laravel.
         </p>
 
         {/* Technology Badges */}

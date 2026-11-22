@@ -7,10 +7,12 @@ import Experience from "@/components/Experience";
 import Work from "@/components/Work";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import JsonLd from "@/components/SEO/JsonLd";
 
 export default function Home() {
   return (
     <main className="relative overflow-hidden">
+      <JsonLd />
       <Header />
       <Hero />
       <About />

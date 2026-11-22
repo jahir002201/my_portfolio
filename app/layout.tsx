@@ -1,66 +1,112 @@
+import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
-import type { Metadata } from "next";
 
-const inter = Inter({ subsets: ["latin"] });
+const inter = Inter({
+  subsets: ["latin"],
+  display: "swap",
+});
+
+const siteUrl = "https://my-portfolio-smoky-xi-63.vercel.app";
 
 export const metadata: Metadata = {
-  title: "Jahirul Islam - Full Stack Developer Portfolio",
+  metadataBase: new URL(siteUrl),
+
+  title: {
+    default:
+      "Md Jahirul Islam | Full-Stack Developer & AI Engineer",
+    template: "%s | Md Jahirul Islam",
+  },
+
   description:
-    "Full Stack Developer specializing in Django, Laravel, React, and REST APIs. Explore projects, skills, and experience of Jahirul Islam.",
+    "Md Jahirul Islam is a Full-Stack Developer and AI Engineer specializing in React, Next.js, Node.js, Express.js, Django, FastAPI, Laravel, and AI-powered application development.",
+
   keywords: [
+    "Md Jahirul Islam",
     "Full Stack Developer",
-    "Jahirul Islam",
-    "Django Developer",
-    "Laravel Developer",
-    "React Developer",
-    "REST API",
-    "Web Developer Bangladesh",
-    "Portfolio"
+   "Full Stack Web Developer",
+    "AI Engineer",
+   "Software Engineer",
+   "React Developer",
+   "Next.js Developer",
+   "Node.js Developer",
+"Express.js Developer",
+"Django Developer",
+"Python Developer",
+"FastAPI Developer",
+"Laravel Developer",
+"Backend Developer",
+"Frontend Developer",
+"REST API Development",
+"AI Application Development",
+"LLM Application Development",
+"PostgreSQL",
+"MySQL",
+"MongoDB",
+"Docker",
+"AWS",
   ],
-  authors: [{ name: "Jahirul Islam", url: "https://my-portfolio-smoky-xi-63.vercel.app" }],
-  metadataBase: new URL("https://my-portfolio-smoky-xi-63.vercel.app"),
+
+  authors: [
+    {
+      name: "Md Jahirul Islam",
+      url: siteUrl,
+    },
+  ],
+
+  creator: "Md Jahirul Islam",
+  publisher: "Md Jahirul Islam",
+
+  alternates: {
+    canonical: "/",
+  },
 
   openGraph: {
-    title: "Jahirul Islam - Full Stack Developer Portfolio",
+    type: "website",
+    locale: "en_US",
+    url: siteUrl,
+    siteName: "Md Jahirul Islam Portfolio",
+    title: "Md Jahirul Islam | Full-Stack Developer & AI Engineer",
     description:
-      "Explore projects and skills of Jahirul Islam, Full Stack Developer specialized in Django, Laravel, and React.",
-    url: "https://my-portfolio-smoky-xi-63.vercel.app",
-    siteName: "Jahirul Islam Portfolio",
+      "Full-Stack Developer & AI Engineer building modern web applications using React, Next.js, Node.js, Express.js, Django, FastAPI, Laravel, and AI technologies.",
     images: [
       {
-        url: "/images/Jahir.jpg",
-        width: 1200,
-        height: 630,
+        url: "/og-image.png",
       },
     ],
-    type: "website",
   },
 
   twitter: {
     card: "summary_large_image",
-    title: "Jahirul Islam - Full Stack Developer Portfolio",
+    title: "Md Jahirul Islam | Full-Stack Developer & AI Engineer",
     description:
-      "Full Stack Developer specializing in Django, Laravel, React, and REST APIs.",
-    images: ["/images/Jahir.jpg"],
+      "Full-Stack Developer & AI Engineer specializing in modern web technologies and AI-powered applications.",
+    images: ["/og-image.png"],
   },
 
   robots: {
     index: true,
     follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
   },
+
+  category: "technology",
 };
 
 export default function RootLayout({
   children,
-}: {
+}: Readonly<{
   children: React.ReactNode;
-}) {
+}>) {
   return (
     <html lang="en">
-      <body className={inter.className}>
-        {children}
-      </body>
+      <body className={inter.className}>{children}</body>
     </html>
   );
 }

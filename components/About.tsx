@@ -27,7 +27,7 @@ const About: React.FC = () => {
   }, []);
 
   const stats = [
-    { value: "1.5+", label: "Years Experience" },
+    { value: "2+", label: "Years Experience" },
     { value: "20+", label: "Projects Built" },
     { value: "3+", label: "Tech Stacks" },
     { value: "500+", label: "DSA Problems" },
@@ -37,6 +37,7 @@ const About: React.FC = () => {
     <section
       id="about"
       ref={ref}
+      aria-labelledby="about-heading"
       className={`scroll-mt-20 overflow-hidden bg-gray-50 px-5 py-20 transition-all duration-700 ease-in-out sm:px-8 lg:py-24 ${
         inView
           ? "translate-y-0 opacity-100"
@@ -50,7 +51,10 @@ const About: React.FC = () => {
             Get to know me
           </p>
 
-          <h2 className="text-3xl font-bold text-gray-900 sm:text-4xl">
+          <h2
+            id="about-heading"
+            className="text-3xl font-bold text-gray-900 sm:text-4xl"
+          >
             About Me
           </h2>
 
@@ -65,13 +69,14 @@ const About: React.FC = () => {
               {/* Decorative Glow */}
               <div className="absolute -inset-3 rounded-3xl bg-gradient-to-br from-blue-400 to-cyan-300 opacity-20 blur-xl transition duration-500 group-hover:opacity-40" />
 
-              {/* Image */}
+              {/* Profile Image */}
               <div className="relative overflow-hidden rounded-3xl border border-gray-200 bg-white shadow-xl">
                 <Image
                   src="/images/profile.jpg"
-                  alt="Md Jahirul Islam - Full-Stack Developer"
+                  alt="Md Jahirul Islam, Full-Stack Developer and AI Engineer"
                   width={500}
                   height={600}
+                  priority={false}
                   className="aspect-[5/6] w-full object-cover transition-transform duration-500 group-hover:scale-105"
                   sizes="(max-width: 640px) 85vw, (max-width: 1024px) 50vw, 400px"
                 />
@@ -82,8 +87,9 @@ const About: React.FC = () => {
                 <p className="text-sm font-bold text-gray-900">
                   Md Jahirul Islam
                 </p>
+
                 <p className="mt-1 text-xs text-blue-600">
-                  Full-Stack Developer
+                  Full-Stack Developer & AI Engineer
                 </p>
               </div>
             </div>
@@ -97,20 +103,38 @@ const About: React.FC = () => {
 
             <h3 className="text-2xl font-bold leading-tight text-gray-900 sm:text-3xl">
               Hi, I&apos;m{" "}
-              <span className="text-blue-600">Md Jahirul Islam</span>
+              <span className="text-blue-600">
+                Md Jahirul Islam
+              </span>
             </h3>
 
+            {/* Introduction */}
             <p className="mt-5 text-base leading-7 text-gray-600 sm:text-lg">
-              I am a Full-Stack Developer passionate about building scalable,
-              production-ready web applications using Django, Laravel, and
-              React. I enjoy solving complex problems and designing clean
-              backend systems.
+              I am a Full-Stack Developer passionate about building
+              scalable, secure, and production-ready web applications.
+              I work with React, Next.js, Node.js, Express.js,
+              Django, FastAPI, and Laravel to develop modern web
+              applications with efficient backend systems and
+              responsive user interfaces.
             </p>
 
+            {/* Expertise */}
             <p className="mt-4 leading-7 text-gray-600">
-              My focus is on clean architecture, REST APIs, system design, and
-              performance optimization. I continuously explore new technologies
-              to build reliable and user-friendly digital experiences.
+              My expertise includes backend development, REST API
+              design, database management, authentication,
+              application architecture, and performance optimization.
+              I enjoy solving complex technical problems and
+              building maintainable software using modern development
+              practices.
+            </p>
+
+            {/* AI Engineering */}
+            <p className="mt-4 leading-7 text-gray-600">
+              Alongside full-stack development, I am expanding my
+              expertise in AI Engineering, focusing on AI-powered
+              applications, Large Language Models (LLMs), prompt
+              engineering, and integrating intelligent capabilities
+              into modern software solutions.
             </p>
 
             {/* Stats Grid */}
@@ -134,6 +158,7 @@ const About: React.FC = () => {
             {/* Contact Button */}
             <a
               href="#contact"
+              aria-label="Contact Md Jahirul Islam"
               className="mt-8 inline-flex items-center justify-center rounded-xl bg-blue-600 px-6 py-3 font-semibold text-white shadow-md transition hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:ring-offset-2"
             >
               Let&apos;s Connect
