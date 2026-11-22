@@ -11,7 +11,7 @@ const siteUrl = "https://my-portfolio-smoky-xi-63.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  
+
   verification: {
     google: "2-0JcYKpJZphOlVtmt6sEYeRLMF_RKd03iePOAzxs8o",
   },
@@ -30,6 +30,7 @@ export const metadata: Metadata = {
     "Full Stack Developer",
    "Full Stack Web Developer",
     "AI Engineer",
+    "Forward Deployed Engineering",
    "Software Engineer",
    "React Developer",
    "Next.js Developer",
