@@ -23,7 +23,7 @@ export const metadata: Metadata = {
   },
 
   description:
-    "Full-Stack Developer & AI Engineer specializing in React, Next.js, Node.js, Express.js, Django, FastAPI, Laravel, and Forward Deployed Engineering.",
+    "Full-Stack Developer & AI Engineer specializing in TypeScript, React, Next.js, Node.js, Express.js, Django, FastAPI, Laravel, and Forward Deployed Engineering.",
 
   keywords: [
     "Md Jahirul Islam",
@@ -32,6 +32,7 @@ export const metadata: Metadata = {
     "AI Engineer",
     "Forward Deployed Engineering",
    "Software Engineer",
+   "TypeScript Developer",
    "React Developer",
    "Next.js Developer",
    "Node.js Developer",
@@ -73,7 +74,7 @@ export const metadata: Metadata = {
     siteName: "Md Jahirul Islam Portfolio",
     title: "Md Jahirul Islam | Full-Stack Developer & AI Engineer",
     description:
-      "Full-Stack Developer & AI Engineer specializing in React, Next.js, Node.js, Express.js, Django, FastAPI, Laravel, and Forward Deployed Engineering.",
+      "Full-Stack Developer & AI Engineer specializing in TypeScript, React, Next.js, Node.js, Express.js, Django, FastAPI, Laravel, and Forward Deployed Engineering.",
     images: [
       {
         url: "/og-image.png",
@@ -88,7 +89,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Md Jahirul Islam | Full-Stack Developer & AI Engineer",
     description:
-      "Full-Stack Developer & AI Engineer specializing in React, Next.js, Node.js, Express.js, Django, FastAPI, Laravel, and Forward Deployed Engineering.",
+      "Full-Stack Developer & AI Engineer specializing in TypeScript, React, Next.js, Node.js, Express.js, Django, FastAPI, Laravel, and Forward Deployed Engineering.",
     images: ["/og-image.png"],
   },
 
