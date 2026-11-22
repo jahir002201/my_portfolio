@@ -73,7 +73,7 @@ export const metadata: Metadata = {
     siteName: "Md Jahirul Islam Portfolio",
     title: "Md Jahirul Islam | Full-Stack Developer & AI Engineer",
     description:
-      "Full-Stack Developer & AI Engineer specializing in React, Next.js, Node.js, Express.js, Django, FastAPI, Laravel, and Forward Deployed Engineering.",
+      "Full-Stack Developer, AI Engineer & Forward Deployed Engineer.",
     images: [
       {
         url: "/og-image.png",
