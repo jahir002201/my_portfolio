@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type FormEvent } from "react";
 
-const EMAIL = "jahir002201@gmail.com";
+const EMAIL = "jahirul002201@gmail.com";
 
 const Contact: React.FC = () => {
   const ref = useRef<HTMLElement | null>(null);
