@@ -46,6 +46,23 @@ const projects: Project[] = [
     category: "Backend API",
   },
   {
+    title: "NodeTS Shop API",
+    desc: "Multi-module e-commerce REST API built with native Node.js HTTP and TypeScript, featuring MongoDB Atlas, JWT authentication, admin/customer roles, cart, wishlist, order management, and SSLCommerz hosted checkout.",
+    image: "/images/nodeTS-shop-api.png",
+    link: "https://github.com/jahir002201/nodeTS-shopApi",
+    stack: [
+      "Node.js",
+      "TypeScript",
+      "Native HTTP",
+      "MongoDB Atlas",
+      "Mongoose",
+      "JWT",
+      "bcryptjs",
+      "SSLCommerz",
+    ],
+    category: "Backend API",
+  },
+  {
     title: "EventHive",
     desc: "Event and ticket booking platform backend built with REST APIs, TypeScript, and PostgreSQL.",
     image: "/images/eventhive.png",
