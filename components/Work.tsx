@@ -56,7 +56,7 @@ const projects: Project[] = [
   {
     title: "School Management API",
     desc: "Backend API for a school management system with role-based access control and JWT authentication.",
-    image: "/images/school-management.png",
+    image: "/images/school-management.jpg",
     link: "https://github.com/jahir002201/school-management",
     stack: ["Node.js", "Express.js", "TypeScript", "PostgreSQL", "JWT", "RBAC"],
     category: "Backend API",
