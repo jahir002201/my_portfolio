@@ -1,0 +1,18 @@
+/* everything is scoped to .mx so the rest of the portfolio is untouched */
+.mx { position: fixed; inset: 0; z-index: 9999; overflow: hidden; background: #0b1026; color: #f6f1e4; font-family: Georgia, serif; }
+.mx * { margin: 0; padding: 0; box-sizing: border-box; }
+.mx .stage { position: absolute; inset: 0; touch-action: none; }
+.mx .stage canvas { display: block; }
+.mx header { position: absolute; top: 24px; left: 16px; right: 16px; text-align: center; pointer-events: none; text-shadow: 0 2px 8px #000; }
+.mx h1 { font-size: clamp(22px, 5vw, 36px); font-weight: 700; letter-spacing: 0.08em; color: #f6f1e4; }
+.mx header p { margin-top: 6px; font-size: clamp(13px, 3.5vw, 17px); opacity: 0.85; }
+.mx nav { position: absolute; bottom: 20px; left: 8px; right: 8px; display: flex; gap: 8px; justify-content: center; }
+.mx button { font: inherit; color: inherit; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.25); border-radius: 999px; padding: 10px 16px; cursor: pointer; }
+.mx button:hover, .mx button:focus-visible { background: rgba(255,255,255,0.22); }
+.mx a { color: #ffc83d; text-decoration: underline; }
+.mx .cross { display: inline-block; margin: 6px 8px 0; font-size: 13px; pointer-events: auto; }
+.mx .panel { position: absolute; bottom: 12px; left: 12px; right: 12px; max-width: 520px; margin: 0 auto; display: flex; flex-direction: column; gap: 8px; align-items: center; text-align: center; font-size: 14px; }
+.mx .panel label { display: flex; gap: 10px; align-items: center; width: 100%; }
+.mx .panel input { flex: 1; accent-color: #ffc83d; }
+.mx .row { display: flex; gap: 8px; width: 100%; justify-content: center; }
+.mx select { font: inherit; color: inherit; background: #1b2348; border: 1px solid rgba(255,255,255,0.25); border-radius: 999px; padding: 8px 12px; min-width: 0; flex: 1; }

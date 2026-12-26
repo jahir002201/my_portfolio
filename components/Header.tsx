@@ -12,6 +12,7 @@ const Header = () => {
     { name: "Experience", href: "#experience" },
     { name: "Work", href: "#work" },
     { name: "Contact", href: "#contact" },
+    { name: "Maths", href: "/math" },
   ];
   const toggleMenu = () => setOpen((prev) => !prev);
   const closeMenu = () => setOpen(false);
@@ -60,7 +61,7 @@ const Header = () => {
       {/* Mobile Menu */}
       <div
         className={`md:hidden overflow-hidden transition-all duration-300 ${
-          open ? "max-h-60 py-4" : "max-h-0"
+          open ? "max-h-96 py-4" : "max-h-0"
         }`}
       >
         <div className="flex flex-col items-center gap-4 font-medium">
