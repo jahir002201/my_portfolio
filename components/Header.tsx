@@ -25,7 +25,7 @@ const Header = () => {
         {/* Logo */}
         <div className="flex items-center gap-3">
           <Image
-            src="/images/jahir.jpg"
+            src="/images/Jahir.jpg"
             width={45}
             height={45}
             alt="Jahirul Islam"

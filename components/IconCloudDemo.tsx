@@ -30,7 +30,7 @@ const images = [
   ...icons.map(
     ([slug, color]) => `https://cdn.simpleicons.org/${slug}${color ? `/${color}` : ""}`
   ),
-  "/images/jahir.jpg",
+  "/images/Jahir.jpg",
 ];
 
 export default function IconCloudDemo() {
