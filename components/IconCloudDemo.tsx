@@ -30,7 +30,6 @@ const images = [
   ...icons.map(
     ([slug, color]) => `https://cdn.simpleicons.org/${slug}${color ? `/${color}` : ""}`
   ),
-  // file location: public/images/profile.jpg
   "/images/jahir.jpg",
 ];
 
