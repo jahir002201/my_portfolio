@@ -6,8 +6,9 @@ import Image from "next/image";
 const Header = () => {
   const [open, setOpen] = useState(false);
   const items = [
-    { name: "Home", href: "#home" },
+    { name: "Home", href: "/" },
     { name: "About", href: "#about" },
+    { name: "Skills", href: "/skills" },
     { name: "Education", href: "#education" },
     { name: "Experience", href: "#experience" },
     { name: "Work", href: "#work" },

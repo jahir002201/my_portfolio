@@ -30,7 +30,8 @@ export default function Viewer({ list }: { list: Entry[] }) {
   return (
     <main className="mx">
       <div ref={mount} className="stage" />
-      <header>
+      <header className="hero">
+        <a className="back" href="/math">← Math forest</a>
         <h1>{eq.name}</h1>
         <p>{eq.formula}</p>
       </header>
@@ -62,7 +63,6 @@ export default function Viewer({ list }: { list: Entry[] }) {
           </select>
           <button onClick={() => step(1)}>Next</button>
         </div>
-        <a href="/math">← Math forest</a>
       </section>
     </main>
   );

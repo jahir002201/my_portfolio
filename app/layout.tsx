@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
+import { cn } from "@/lib/utils";
 
 const inter = Inter({
   subsets: ["latin"],
   display: "swap",
+  variable: "--font-sans",
 });
 
 const siteUrl = "https://my-portfolio-smoky-xi-63.vercel.app";
@@ -17,8 +19,7 @@ export const metadata: Metadata = {
   },
 
   title: {
-    default:
-      "Md Jahirul Islam | Full-Stack Developer & AI Engineer",
+    default: "Md Jahirul Islam | Full-Stack Developer & AI Engineer",
     template: "%s | Md Jahirul Islam",
   },
 
@@ -28,29 +29,29 @@ export const metadata: Metadata = {
   keywords: [
     "Md Jahirul Islam",
     "Full Stack Developer",
-   "Full Stack Web Developer",
+    "Full Stack Web Developer",
     "AI Engineer",
     "Forward Deployed Engineering",
-   "Software Engineer",
-   "TypeScript Developer",
-   "React Developer",
-   "Next.js Developer",
-   "Node.js Developer",
-"Express.js Developer",
-"Django Developer",
-"Python Developer",
-"FastAPI Developer",
-"Laravel Developer",
-"Backend Developer",
-"Frontend Developer",
-"REST API Development",
-"AI Application Development",
-"LLM Application Development",
-"PostgreSQL",
-"MySQL",
-"MongoDB",
-"Docker",
-"AWS",
+    "Software Engineer",
+    "TypeScript Developer",
+    "React Developer",
+    "Next.js Developer",
+    "Node.js Developer",
+    "Express.js Developer",
+    "Django Developer",
+    "Python Developer",
+    "FastAPI Developer",
+    "Laravel Developer",
+    "Backend Developer",
+    "Frontend Developer",
+    "REST API Development",
+    "AI Application Development",
+    "LLM Application Development",
+    "PostgreSQL",
+    "MySQL",
+    "MongoDB",
+    "Docker",
+    "AWS",
   ],
 
   authors: [
@@ -114,7 +115,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={cn("font-sans", inter.variable)}>
       <body className={inter.className}>{children}</body>
     </html>
   );

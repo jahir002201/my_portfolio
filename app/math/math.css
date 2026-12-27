@@ -10,9 +10,24 @@
 .mx button { font: inherit; color: inherit; background: rgba(255,255,255,0.1); border: 1px solid rgba(255,255,255,0.25); border-radius: 999px; padding: 10px 16px; cursor: pointer; }
 .mx button:hover, .mx button:focus-visible { background: rgba(255,255,255,0.22); }
 .mx a { color: #ffc83d; text-decoration: underline; }
-.mx .cross { display: inline-block; margin: 6px 8px 0; font-size: 13px; pointer-events: auto; }
 .mx .panel { position: absolute; bottom: 12px; left: 12px; right: 12px; max-width: 520px; margin: 0 auto; display: flex; flex-direction: column; gap: 8px; align-items: center; text-align: center; font-size: 14px; }
 .mx .panel label { display: flex; gap: 10px; align-items: center; width: 100%; }
 .mx .panel input { flex: 1; accent-color: #ffc83d; }
 .mx .row { display: flex; gap: 8px; width: 100%; justify-content: center; }
 .mx select { font: inherit; color: inherit; background: #1b2348; border: 1px solid rgba(255,255,255,0.25); border-radius: 999px; padding: 8px 12px; min-width: 0; flex: 1; }
+
+/* forest header */
+.mx header.hero { top: 0; left: 0; right: 0; padding: 16px 16px 28px; background: linear-gradient(rgba(11,16,38,0.92) 40%, transparent); }
+.mx .hero h1 { margin-top: 4px; }
+.mx .hero .back { display: inline-block; pointer-events: auto; font-size: 13px; color: #f6f1e4; text-decoration: none; padding: 6px 12px; border: 1px solid rgba(255,255,255,0.2); border-radius: 999px; background: rgba(255,255,255,0.08); }
+.mx .hero .links { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 14px; list-style: none; }
+.mx .hero .links a { display: inline-flex; align-items: center; gap: 8px; min-height: 38px; padding: 6px 8px 6px 14px; pointer-events: auto; white-space: nowrap; font: 500 13px system-ui, sans-serif; text-shadow: none; text-decoration: none; color: #f6f1e4; background: rgba(27,35,72,0.85); border: 1px solid rgba(255,255,255,0.18); border-radius: 999px; transition: border-color 0.2s, background 0.2s; }
+.mx .hero .links a:hover, .mx .hero .links a:focus-visible, .mx .hero .back:hover, .mx .hero .back:focus-visible { border-color: #ffc83d; background: #2b3563; }
+.mx .hero .links span { min-width: 24px; padding: 2px 7px; border-radius: 999px; background: #ffc83d; color: #0b1026; font-weight: 700; font-size: 11px; text-align: center; }
+@media (min-width: 800px) { .mx .hero .back { position: absolute; left: 16px; top: 16px; } }
+/* phones: one row that swipes sideways, so the trees stay visible */
+@media (max-width: 600px) {
+  .mx .hero .links { flex-wrap: nowrap; justify-content: flex-start; overflow-x: auto; margin-left: -16px; margin-right: -16px; padding: 0 16px 4px; pointer-events: auto; scrollbar-width: none; }
+}
+/* keeps long titles clear of the back button on wide screens */
+@media (min-width: 800px) { .mx header.hero h1 { padding: 0 150px; } }

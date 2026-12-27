@@ -5,6 +5,15 @@ import { createForest } from './lib/scene';
 import { TREES } from './lib/trees';
 import './math.css';
 
+// [address, label, number of items]
+const PAGES: [string, string, number][] = [
+  ['/math/equations', 'Equations in 3D', 17],
+  ['/math/top10', 'Top equations', 10],
+  ['/math/physics', 'Physics', 5],
+  ['/math/datascience', 'Data science', 21],
+  ['/math/statistics', 'Statistics', 10],
+];
+
 export default function Forest() {
   const mount = useRef<HTMLDivElement>(null);
   const forest = useRef<ReturnType<typeof createForest> | null>(null);
@@ -40,15 +49,22 @@ export default function Forest() {
   return (
     <main className="mx">
       <div ref={mount} className="stage" />
-      <header>
+      <header className="hero">
+        <a className="back" href="/">← Portfolio</a>
         <h1>{tree ? tree.name : 'Math forest'}</h1>
         <p>{tree ? tree.formula : 'Twenty trees grown from equations. Tap one.'}</p>
-        <a className="cross" href="/math/equations">Equations in 3D →</a>
-        <a className="cross" href="/math/top10">Top 10 equations →</a>
-        <a className="cross" href="/math/physics">5 physics equations →</a>
-        <a className="cross" href="/math/datascience">21 data science equations →</a>
-        <a className="cross" href="/math/statistics">10 statistics formulas →</a>
-        <a className="cross" href="/">← Portfolio</a>
+        {!tree && (
+          <ul className="links" aria-label="More math pages">
+            {PAGES.map(([href, label, count]) => (
+              <li key={href}>
+                <a href={href}>
+                  {label}
+                  <span>{count}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
       </header>
       <nav>
         <button onClick={() => setIndex((i) => (i <= 0 ? TREES.length - 1 : i - 1))}>Previous</button>
